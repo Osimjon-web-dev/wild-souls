@@ -1,0 +1,152 @@
+ .navbar{
+  background-image: url(../public/img/soul.png);
+  background-size: cover;
+  height: 800px;
+ }
+ .nav-link{
+  margin-top: -100px;
+ }
+ .daraxt{
+  margin-top: -175px;
+ }
+.eman{
+  margin-top: -550px;
+}
+
+.loved{
+  height: 300px;
+  width: 100%;
+  background-color: rgb(255, 130, 40);
+}
+.soul{
+  height: 986px;
+  background-color: rgb(255, 130, 40);
+  padding-top: 200px;
+}
+.job{
+  padding-top: 75px;
+}
+.Gift{
+  gap: 50px;
+  height: 750px;
+  background-color: rgba(245, 175, 185, 1);
+  padding-top: 70px;
+}
+.gift-left{
+  background-image: url(../public/img/kok.png);
+  max-width: 665px;
+  max-height: 681px;
+}
+.gift-right{
+  background-image: url(../public/img/qizil.png);
+  max-width: 445px;
+  max-height: 681px;
+}
+.soul-card{
+  background-color:rgba(114, 160, 128, 1);
+  width: 360px;
+  height: 600px;
+  border-radius: 275px;
+  align-items: center;
+}
+.wayn{
+  background-color: rgba(245, 175, 185, 1);
+  padding-top: 270px;
+}
+.kiss{
+  height: 475px;
+  background-color: rgba(233, 168, 198, 1);
+  padding-top: 150px;
+}
+.zidan{
+  padding-bottom: 250px;
+}
+.way{
+  padding-top: 250px;
+}
+.but{
+  margin-left: 30px;
+  background-color: rgb(66, 114, 80); border: none;
+}
+.pea{
+  border-bottom: 2px solid black;
+  width: 155px;
+}
+.nut{
+  height: 950px; 
+  background-color: rgb(255, 130, 40);
+  padding-top: 250px;
+}
+
+.sar{
+  margin-right: -112px;
+  width: 125px;
+}
+.jigar{
+  background-color: rgba(169, 93, 80, 1);
+  margin-top: 100px;
+margin-bottom: 100px;
+}
+.havo{
+  background-color: rgba(171, 175, 214, 1);
+}
+.way{
+  height: 780px;
+  background-color: rgb(255, 130, 40);
+}
+.lavash{
+  height: auto;
+}
+.bot{
+  margin-bottom: 100px;
+
+}
+.recipes{
+min-height: 900px;
+background-color: rgba(245, 175, 185, 1);
+}
+.recipes-bottom{
+  margin-top: 180px;
+}
+.hop{
+  margin-top: -80px;
+}
+.class{
+  margin-top: 100px;
+  margin-bottom: 70px ;
+}
+
+
+@media (max-width: 576px) {
+  .soul-card {
+    width: 200px;
+    height: 280px;
+    border-radius: 140px;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+  .soul-card {
+    width: 250px;
+    height: 360px;
+    border-radius: 200px;
+  }
+}
+.footer{
+  min-height: 1100px;
+  background-color: rgba(190, 90, 75, 1);
+}
+.windows{
+  max-width: 165px;
+  min-height: 50px;
+}
+
+@media (max-width: 992px) {
+  .wayn {
+padding-top: 600px;
+  }
+}
+
+
+
+
